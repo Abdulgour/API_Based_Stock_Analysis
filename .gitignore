@@ -1,0 +1,12 @@
+# Ignore virtual env
+venv/
+__pycache__/
+
+# Ignore data files
+data/
+
+# Ignore API keys
+.env
+
+# Ignore Jupyter auto-saves
+.ipynb_checkpoints/
