@@ -9,4 +9,15 @@ data/
 .env
 
 # Ignore Jupyter auto-saves
+ipynb_checkpoint.ipynb/
+
+# Environment & build
+.venv/
+__pycache__/
+
+
+# Jupyter checkpoints
 .ipynb_checkpoints/
+
+# VS Code settings
+.vscode/
