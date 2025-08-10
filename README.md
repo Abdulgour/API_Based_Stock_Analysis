@@ -173,3 +173,10 @@ mean   137.920000  138.120000  137.750000  137.935000   4230.000000   137.935000
 
 ## License
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## 🤝 Connect
+📧 Email: padhanabdul@gmail.com
+💼 LinkedIn: [Mohd Abdullah](https://www.linkedin.com/in/mohd-abdullah-783073244/)  
+📂 GitHub: [Mohd Abdullah's GitHub](https://github.com/Abdulgour)  
+🏆 HackerRank: [Mohd Abdullah's HackerRank](https://www.hackerrank.com/profile/padhanabdul)  
+💡 LeetCode: [Mohd Abdullah's LeetCode](https://leetcode.com/u/abdulgour/)
